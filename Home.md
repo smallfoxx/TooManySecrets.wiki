@@ -13,8 +13,8 @@ Here is a list of the exported commands/functions:
 | --- | --- | --- |
 | **[[New-TooManyPassword]]** | _New-Password_, _newpwd_ | Create a new secret with a randomized password value |
 | **[[Get-TooManyPassword]]** | _Get-Password_, _gpwd_ | Retrieve the password/value of a secret from the Key Vault |
-| **[[Set-TooManyPassword]]** | _Set-Password_, _spwd_ | Retrieve the password/value of a secret from the Key Vault |
-| **[[Select-TooManyKeyVault]]** | _Select-KeyVault_ | Retrieve the password/value of a secret from the Key Vault |
+| **[[Set-TooManyPassword]]** | _Set-Password_, _spwd_ | Set the password/value of a secret from the Key Vault |
+| **[[Select-TooManyKeyVault]]** | _Select-KeyVault_ | Specify the default Key Vault to use for all services |
 | **[[Get-TooManySecret]]** | _Get-Secret_ |   |
 | **[[Update-TooManySecret]]** | _Update-Secret_ |   |
 | **[[Set-TooManySecret]]** | _Set-Secret_ |   |
