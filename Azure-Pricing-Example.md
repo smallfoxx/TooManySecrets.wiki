@@ -1,4 +1,3 @@
-# Azure Pricing Example
 This solution utilizes Azure's Key Vault & Azure AD and plans to utilize Storage Account, and possibly App Configuration. Like most cloud providers, Azure charges you for what you use. However, the intent of this code is to be minimal usage/needs and ideally little usage.
 
 Azure provides a [Pricing Calculator](https://azure.microsoft.com/en-us/pricing/calculator/) you can use to help estimate your costs of consumption. This is a small example of usage you could expect with a few users retrieving less than 10,000 secrets per month:
