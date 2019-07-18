@@ -20,5 +20,5 @@ Here is a list of the exported commands/functions:
 | **[[Set-TooManySecret]]** | _Set-Secret_ |   |
 | **[[Test-TooManyKeyVault]]** |  |   |
 | **[[Get-TooManyKeyVault]]** |  |   |
-| **[[New-TooManyKeyVault]]** | _System.Object[]_ |   |
+| **[[New-TooManyKeyVault]]** |  |   |
 | **[[Convert-TooManyKey]]** | _Convert-Key_ |   |
