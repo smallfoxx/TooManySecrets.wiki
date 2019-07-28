@@ -5,9 +5,9 @@ Here is a list of the exported commands/functions:
 
 | Function | Alias(es) | [[Nested]] Module | Description |
 | --- | --- | --- | --- |
-| **[[Select-TooManyKeyVault]]** | _Select-KeyVault_ | [[Mother]]  | Specify the default Key Vault to use for all services |
-| **[[Test-TooManyKeyVault]]** |  | [[Mother]]  |   |
-| **[[Get-TooManyKeyVault]]** |  | [[Mother]]  |   |
-| **[[New-TooManyKeyVault]]** |  | [[Mother]]  |   |
-| **[[Select-TooManyTable]]** | _Select-KeyVault_ | [[Mother]]  | Specify the default Table in Storage Account to use for all Metadata |
-| **[[Test-TooManyTable]]** |  | [[Mother]]  |   |
+| **[[Select-TooManyKeyVault]]** | _Select-KeyVault_ | Mother  | Specify the default Key Vault to use for all services |
+| **[[Test-TooManyKeyVault]]** |  | Mother  |   |
+| **[[Get-TooManyKeyVault]]** |  | Mother  |   |
+| **[[New-TooManyKeyVault]]** |  | Mother  |   |
+| **[[Select-TooManyTable]]** | _Select-KeyVault_ | Mother  | Specify the default Table in Storage Account to use for all Metadata |
+| **[[Test-TooManyTable]]** |  | Mother  |   |
