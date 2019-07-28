@@ -13,6 +13,7 @@ As this code is Open Source, your main costs is Azure consumption charges which 
 
 * [[Installation]]
 * [[Usage]]
+* [[Nested Modules|Nested]]
 
 # Commands
 Here is a list of the exported commands/functions:
@@ -23,10 +24,13 @@ Here is a list of the exported commands/functions:
 | **[[Get-TooManyPassword]]** | _Get-Password_, _gpwd_ | Retrieve the password/value of a secret from the Key Vault |
 | **[[Set-TooManyPassword]]** | _Set-Password_, _spwd_ | Set the password/value of a secret from the Key Vault |
 | **[[Select-TooManyKeyVault]]** | _Select-KeyVault_ | Specify the default Key Vault to use for all services |
-| **[[Get-TooManySecret]]** | _Get-Secret_ |   |
-| **[[Update-TooManySecret]]** | _Update-Secret_ |   |
-| **[[Set-TooManySecret]]** | _Set-Secret_ |   |
+| **[[Get-TooManySecret]]** | _Get-Secret_ | Get object for entry of Key Vault and Meta data |
+| **[[Update-TooManySecret]]** | _Update-Secret_ | Take any settings of a Secret object and use it to update Vault entry |
+| **[[Set-TooManySecret]]** | _Set-Secret_ | Set property or properties of a Secret object |
 | **[[Test-TooManyKeyVault]]** |  |   |
 | **[[Get-TooManyKeyVault]]** |  |   |
 | **[[New-TooManyKeyVault]]** |  |   |
 | **[[Convert-TooManyKey]]** | _Convert-Key_ |   |
+| **[[Get-TooManyMeta]]** |  | Get the [[metabase|Metabase]] values from the table related to a Secret |
+| **[[Set-TooManyMeta]]** |  | Set the metabase values from the table related to a Secret |
+
