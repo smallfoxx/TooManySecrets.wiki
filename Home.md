@@ -18,19 +18,21 @@ As this code is Open Source, your main costs is Azure consumption charges which 
 # Commands
 Here is a list of the exported commands/functions:
 
-| Function | Alias(es) | Description |
-| --- | --- | --- |
-| **[[New-TooManyPassword]]** | _New-Password_, _newpwd_ | Create a new secret with a randomized password value |
-| **[[Get-TooManyPassword]]** | _Get-Password_, _gpwd_ | Retrieve the password/value of a secret from the Key Vault |
-| **[[Set-TooManyPassword]]** | _Set-Password_, _spwd_ | Set the password/value of a secret from the Key Vault |
-| **[[Select-TooManyKeyVault]]** | _Select-KeyVault_ | Specify the default Key Vault to use for all services |
-| **[[Get-TooManySecret]]** | _Get-Secret_ | Get object for entry of Key Vault and Meta data |
-| **[[Update-TooManySecret]]** | _Update-Secret_ | Take any settings of a Secret object and use it to update Vault entry |
-| **[[Set-TooManySecret]]** | _Set-Secret_ | Set property or properties of a Secret object |
-| **[[Test-TooManyKeyVault]]** |  |   |
-| **[[Get-TooManyKeyVault]]** |  |   |
-| **[[New-TooManyKeyVault]]** |  |   |
-| **[[Convert-TooManyKey]]** | _Convert-Key_ |   |
-| **[[Get-TooManyMeta]]** |  |  Get the [[Metabase]] values from the table related to a Secret  |
-| **[[Set-TooManyMeta]]** |  | Set the Metabase values from the table related to a Secret |
+| Function | Alias(es) | [[Nested]] Module | Description |
+| --- | --- | --- | --- |
+| **[[New-TooManyPassword]]** | _New-Password_, _newpwd_ | [[Whistler]] | Create a new secret with a randomized password value |
+| **[[Get-TooManyPassword]]** | _Get-Password_, _gpwd_ | [[Whistler]]  | Retrieve the password/value of a secret from the Key Vault |
+| **[[Set-TooManyPassword]]** | _Set-Password_, _spwd_ | [[Whistler]]  | Set the password/value of a secret from the Key Vault |
+| **[[Select-TooManyKeyVault]]** | _Select-KeyVault_ | [[Mother]]  | Specify the default Key Vault to use for all services |
+| **[[Get-TooManySecret]]** | _Get-Secret_ | [[Whistler]]  | Get object for entry of Key Vault and Meta data |
+| **[[Update-TooManySecret]]** | _Update-Secret_ | [[Whistler]]  | Take any settings of a Secret object and use it to update Vault entry |
+| **[[Set-TooManySecret]]** | _Set-Secret_ | [[Whistler]]  | Set property or properties of a Secret object |
+| **[[Test-TooManyKeyVault]]** |  | [[Mother]]  |   |
+| **[[Get-TooManyKeyVault]]** |  | [[Mother]]  |   |
+| **[[New-TooManyKeyVault]]** |  | [[Mother]]  |   |
+| **[[Select-TooManyTable]]** | _Select-KeyVault_ | [[Mother]]  | Specify the default Table in Storage Account to use for all Metadata |
+| **[[Test-TooManyTable]]** |  | [[Mother]]  |   |
+| **[[Convert-TooManyKey]]** | _Convert-Key_ | [[Whistler]]  |   |
+| **[[Get-TooManyMeta]]** |  | [[Carl]]  | Get the [[Metabase]] values from the table related to a Secret  |
+| **[[Set-TooManyMeta]]** |  | [[Carl]]  | Set the Metabase values from the table related to a Secret |
 
