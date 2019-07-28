@@ -31,6 +31,6 @@ Here is a list of the exported commands/functions:
 | **[[Get-TooManyKeyVault]]** |  |   |
 | **[[New-TooManyKeyVault]]** |  |   |
 | **[[Convert-TooManyKey]]** | _Convert-Key_ |   |
-| **[[Get-TooManyMeta]]** |  | Get the [[metabase|Metabase]] values from the table related to a Secret |
-| **[[Set-TooManyMeta]]** |  | Set the metabase values from the table related to a Secret |
+| **[[Get-TooManyMeta]]** |  |  Get the [[Metabase]] values from the table related to a Secret  |
+| **[[Set-TooManyMeta]]** |  | Set the Metabase values from the table related to a Secret |
 
