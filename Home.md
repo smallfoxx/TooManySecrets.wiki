@@ -20,6 +20,7 @@ Here is a list of the exported commands/functions:
 
 | Function | Alias(es) | [[Nested]] Module | Description |
 | --- | --- | --- | --- |
+| **[[Register-TooManySecret]]** | _Register-TooManySecrets_ | [[Mother]] | regiser
 | **[[New-TooManyPassword]]** | _New-Password_, _newpwd_ | [[Whistler]] | Create a new secret with a randomized password value |
 | **[[Get-TooManyPassword]]** | _Get-Password_, _gpwd_ | [[Whistler]]  | Retrieve the password/value of a secret from the Key Vault |
 | **[[Set-TooManyPassword]]** | _Set-Password_, _spwd_ | [[Whistler]]  | Set the password/value of a secret from the Key Vault |
