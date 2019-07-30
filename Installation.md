@@ -6,4 +6,11 @@ You can also download this module and copy the folder to either of these two loc
 * %SystemRoot%\System32\WindowsPowerShell\v1.0\Modules\
 * C:\Users\%Username%\Documents\WindowsPowerShell\Modules\
 
+## Register
+To ensure that general settings (such as subscription, key vault, storage account, etc.), use the [[Register-TooManySecret]] cmdlet to configure defaults and values.
+
+`Register-TooManySecret`
+
+## Next Steps
+
 Once the module is installed, review [[Usage]] for how to load and use the module.
