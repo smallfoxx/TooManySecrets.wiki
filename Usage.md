@@ -1,8 +1,10 @@
 Once [[installed|Installation]], simply import the module to an active PowerShell session:
-  Import-Module TooManySecrets
+
+ ` Import-Module TooManySecrets `
 
 If you have more than one Key Vault in your Azure Subscription, use the following command to set your default Key Vault for this session:
-  Select-TooManyKeyVault -Name <KeyVaultName>
+
+ ` Select-TooManyKeyVault -Name <KeyVaultName> `
 
 Common commands:
 
