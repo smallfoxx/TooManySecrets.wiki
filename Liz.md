@@ -1,7 +1,7 @@
 The [[Nested Module|Nested]] that is responsible for Manages and accesses local data such as registries, configuration files, etc..
 
 # Commands
-Here is a list of the exported commands/functions:
+Here is a list of the exported [[commands/functions|Commands]]:
 
 | Function | Alias(es) | [[Nested]] Module | Description |
 | --- | --- | --- | --- |
