@@ -1,7 +1,7 @@
 The [[Nested Module|Nested]] that controls & responsible for all the connection and management to Azure and its Resources (ie: Key Vault, Storage Account, etc.).
 
 # Commands
-Here is a list of the exported commands/functions:
+Here is a list of the exported [[commands/functions|Commands]]:
 
 | Function | Alias(es) | [[Nested]] Module | Description |
 | --- | --- | --- | --- |
