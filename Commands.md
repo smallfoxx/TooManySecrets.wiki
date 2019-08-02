@@ -19,4 +19,10 @@ All of the relevant commands and functions are exported from the [[nested module
 | **[[Convert-TooManyKey]]** | _Convert-Key_ | [[Whistler]]  |   |
 | **[[Get-TooManyMeta]]** |  | [[Carl]]  | Get the [[Metabase]] values from the table related to a Secret  |
 | **[[Set-TooManyMeta]]** |  | [[Carl]]  | Set the Metabase values from the table related to a Secret |
-
+| **[[Get-TooManySetting]]** |  | [[Liz]]  | Get a configuration setting  |
+| **[[Set-TooManyMeta]]** |  | [[Liz]]  | Set a configuration setting |
+| **[[Test-TooManySetting]]** |  | [[Liz]]  |   |
+| **[[Register-TooManySetting]]** |  | [[Liz]]  |   |
+| **[[Import-TooManySetting]]** |  | [[Liz]]  |   |
+| **[[Export-TooManySetting]]** |  | [[Liz]]  |   |
+| **[[Get-Variables]]** |  | [[Liz]]  |   |
