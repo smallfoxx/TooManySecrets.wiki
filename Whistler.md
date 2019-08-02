@@ -1,7 +1,7 @@
 The [[Nested Module|Nested]] that is responsible for managing and manipulate secure data such as Secrets, Passwords, Keys, and encryption.
 
 # Commands
-Here is a list of the exported commands/functions:
+Here is a list of the exported [[commands/functions|Commands]]:
 
 | Function | Alias(es) | [[Nested]] Module | Description |
 | --- | --- | --- | --- |
