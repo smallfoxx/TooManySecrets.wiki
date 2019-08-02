@@ -20,7 +20,7 @@ All of the relevant commands and functions are exported from the [[nested module
 | **[[Get-TooManyMeta]]** |  | [[Carl]]  | Get the [[Metabase]] values from the table related to a Secret  |
 | **[[Set-TooManyMeta]]** |  | [[Carl]]  | Set the Metabase values from the table related to a Secret |
 | **[[Get-TooManySetting]]** |  | [[Liz]]  | Get a configuration setting  |
-| **[[Set-TooManyMeta]]** |  | [[Liz]]  | Set a configuration setting |
+| **[[Set-TooManySetting]]** |  | [[Liz]]  | Set a configuration setting |
 | **[[Test-TooManySetting]]** |  | [[Liz]]  |   |
 | **[[Register-TooManySetting]]** |  | [[Liz]]  |   |
 | **[[Import-TooManySetting]]** |  | [[Liz]]  |   |
