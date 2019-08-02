@@ -6,7 +6,7 @@ If you have more than one Key Vault in your Azure Subscription, use the followin
 
  ` Select-TooManyKeyVault -Name <KeyVaultName> `
 
-Common commands:
+Common [[commands|Commands]]:
 
  `Get-Password -Name <PasswordName>` 
  
