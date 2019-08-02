@@ -1,4 +1,4 @@
-All of the relevant commands and functions are exported from the [[nested modules|Nested]] and available once this module is imported.
+All of the relevant commands and functions are exported from the [[nested modules|Nested]] and available once this module is [[imported|Usage]].
 
 
 | Function | Alias(es) | [[Nested]] Module | Description |
