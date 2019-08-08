@@ -14,7 +14,7 @@ All of the relevant commands and functions are exported from the [[nested module
 | **[[Test-TooManyKeyVault]]** |  | [[Mother]]  |   |
 | **[[Get-TooManyKeyVault]]** |  | [[Mother]]  |   |
 | **[[New-TooManyKeyVault]]** |  | [[Mother]]  |   |
-| **[[Select-TooManyTable]]** | _Select-KeyVault_ | [[Mother]]  | Specify the default Table in Storage Account to use for all Metadata |
+| **[[Select-TooManyTable]]** |   | [[Mother]]  | Specify the default Table in Storage Account to use for all Metadata |
 | **[[Test-TooManyTable]]** |  | [[Mother]]  |   |
 | **[[Convert-TooManyKey]]** | _Convert-Key_ | [[Whistler]]  |   |
 | **[[Get-TooManyMeta]]** |  | [[Carl]]  | Get the [[Metabase]] values from the table related to a Secret  |
