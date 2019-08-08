@@ -1,4 +1,4 @@
-![TMS Design Essential](../../raw/master/Documentation/TMS-Design_Basic.png)
+![TMS Design Essential](https://github.com/smallfoxx/TooManySecrets/raw/master/Documentation/TMS-Design_Basic.png)
 Once [[installed|Installation]], simply import the module to an active PowerShell session:
 
  ` Import-Module TooManySecrets `
