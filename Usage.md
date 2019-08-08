@@ -10,6 +10,7 @@ If you have more than one Key Vault in your Azure Subscription, use the followin
  ` Select-TooManyKeyVault -Name <KeyVaultName> `
 
 To use the metadata, the module needs an Azure Table which exist inside a Storage Account.  To specify the default table, use this:
+
  ` $TMSStorageAccount = Get-AzStorageAccount -ResourceGroupName "TMS-RG" -Name "comptmsmeta2936"
  Select-TooManyTable -StorageAccount $TMSStorageAccount -Name "TMSMetadata"`
 
