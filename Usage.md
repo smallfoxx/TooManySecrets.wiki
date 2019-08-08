@@ -1,13 +1,21 @@
 ![TMS Design Essential](https://github.com/smallfoxx/TooManySecrets/raw/master/Documentation/TMS-Design_Basic.png)
+### Loading
 Once [[installed|Installation]], simply import the module to an active PowerShell session:
 
  ` Import-Module TooManySecrets `
 
-If you have more than one Key Vault in your Azure Subscription, use the following command to set your default Key Vault for this session:
+### Configuration
+If you have more than one Key Vault in your Azure Subscription, use the following command to set your default Key Vault for this and future sessions:
 
  ` Select-TooManyKeyVault -Name <KeyVaultName> `
 
-Common [[commands|Commands]]:
+To use the metadata, the module needs an Azure Table which exist inside a Storage Account.  To specify the default table, use this:
+ ` $TMSStorageAccount = Get-AzStorageAccount -ResourceGroupName "TMS-RG" -Name "comptmsmeta2936"
+ Select-TooManyTable -StorageAccount $TMSStorageAccount -Name "TMSMetadata"`
+
+> _Sets the default table to the one named "TMSMetadata" in the storage account "comptmsmeta2936" in the resource group "TMS-RG"_
+
+### Common [[commands|Commands]]:
 
  `Get-Password -Name <PasswordName>` 
  
