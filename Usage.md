@@ -11,17 +11,17 @@ Common [[commands|Commands]]:
 
  `Get-Password -Name <PasswordName>` 
  
->  _Returns a SecureString object of the password contained in the secret named "PasswordName"_
+>  _Returns a SecureString object of the password contained in the secret named "<PasswordName>"_
  
   
   `Get-Password -Name <Pass> -AsPlainText | Set-Clipboard`
   
->  _Copies the password kept in the secret named "Pass" directly to the clipboard as clear text_
+>  _Copies the password kept in the secret named "<Pass>" directly to the clipboard as clear text_
  
  
    `Set-Password -Name <MyPassword> -Value "P@ssword1234"`
   
->  _Creates a secret or password named "MyPassword" with the text P@ssword1234_
+>  _Creates a secret or password named "<MyPassword>" with the text P@ssword1234_
  
  
    `$cred = Get-Credential MyUser@domain.com` ;
