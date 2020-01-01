@@ -21,9 +21,9 @@ If there are not currently resources deployed to your Azure Subscription, you ca
 
 You can specify existing resources and with will use those.  Any resources not found it will create.  The resources it requires are:
 * Resource Group - contains all the resources
-** Key Vault - contains secured secrets
-** Storage Account - contains the table for metadata
-*** Table - contains metadata
+* Key Vault - contains secured secrets
+* Storage Account - contains the table for metadata
+* Table - contains metadata
 
 ## Next Steps
 
