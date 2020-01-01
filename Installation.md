@@ -14,6 +14,17 @@ To ensure that general settings (such as subscription, key vault, storage accoun
 
 `Register-TooManySecret`
 
+## Create Reseources
+If there are not currently resources deployed to your Azure Subscription, you can run the [[Install-TooManySecret]] cmdlet to have it create the resources needed.
+
+`Install-TooManySecret`
+
+You can specify existing resources and with will use those.  Any resources not found it will create.  The resources it requires are:
+* Resource Group - contains all the resources
+** Key Vault - contains secured secrets
+** Storage Account - contains the table for metadata
+*** Table - contains metadata
+
 ## Next Steps
 
 Once the module is installed, review [[Usage]] for how to load and use the module.
