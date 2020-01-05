@@ -19,7 +19,7 @@ To use the metadata, the module needs an Azure Table which exist inside a Storag
 
 ### Custom Class Objects
 
-The results for the get methods return objects with the custom [[TMSSecret]] Class type.
+The results for the get methods return objects with the custom [[TMSSecret Class]] type.
 
 ### Common [[commands|Commands]]:
 
