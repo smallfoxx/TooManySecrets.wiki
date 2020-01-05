@@ -17,6 +17,10 @@ To use the metadata, the module needs an Azure Table which exist inside a Storag
 
 > _Sets the default table to the one named "TMSMetadata" in the storage account "comptmsmeta2936" in the resource group "TMS-RG"_
 
+### Custom Class Objects
+
+The results for the get methods return objects with the custom [[TMSSecret]] Class type.
+
 ### Common [[commands|Commands]]:
 
  `Get-Password -Name <PasswordName>` 
