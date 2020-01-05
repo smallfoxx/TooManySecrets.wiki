@@ -38,7 +38,7 @@ The results for the get methods return objects with the custom [[TMSSecret Class
 >  _Creates a secret or password named "&lt;MyPassword&gt;" with the text P@ssword1234_
  
  
-   `$cred = Get-Credential MyUser ;`
+   `$cred = Get-Credential MyUser ;` 
   `Set-Password -Name $cred.username -SecureValue $cred.password`
   
 >  _Prompts the user for a username & password, and stores those values to the key vault with the username as the name as the secret and the password as the value_
