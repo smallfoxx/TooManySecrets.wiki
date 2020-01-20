@@ -14,6 +14,7 @@ As this code is Open Source, your main costs is Azure consumption charges which 
 * [[Installation]]
 * [[Usage]]
 * [[Nested Modules|Nested]]
+* [[Version History]]
 
 # Commands
 All of the relevant [[commands and functions|Commands]] are exported from the nested modules and available once this module is imported.
