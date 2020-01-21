@@ -16,3 +16,7 @@ Migration to custom classes and patch functions.
 * Added Method [[CopyToClipboard]]\(\)
 * Fixed issue with of miss updating keyvault value
 * Fixed issue when creating new property
+
+## SUPERSEDED
+
+* Replaced by [[v0.5.0052.2109|Version-0.5.0052.2109]]
